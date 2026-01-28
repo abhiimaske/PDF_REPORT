@@ -62,6 +62,5 @@ The program generates a formatted PDF report:
 3. (Optional) Create and activate a virtual environment
 4. Install required library:
 
-   --> pip install fpdf
-
- 
+   --> pip install fpd2
+   
